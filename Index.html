@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Catálogo Store EW</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', Arial, sans-serif; }
+    body { background: #f8f8f8; }
+    
+    header {
+      background: linear-gradient(90deg, #7f00ff, #e100ff);
+      color: black;
+      padding: 30px 20px;
+      text-align: center;
+    }
+    header h1 { font-size: 2.2rem; }
+    header p { opacity: 0.9; }
+
+    .busca {
+      max-width: 600px;
+      margin: 20px auto;
+      padding: 0 20px;
+    }
+    .busca input {
+      width: 100%;
+      padding: 12px;
+      border: 2px solid #e100ff;
+      border-radius: 8px;
+      font-size: 1rem;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 30px auto;
+      padding: 20px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 25px;
+    }
+    
+    .produto {
+      background: white;
+      border-radius: 15px;
+      padding: 15px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+      transition: transform 0.2s;
+    }
+    .produto:hover { transform: translateY(-5px); }
+    
+    .produto img {
+      width: 100%;
+      height: 250px;
+      object-fit: cover;
+      border-radius: 10px;
+    }
+    
+    .produto h3 { margin: 12px 0 5px; font-size: 1.1rem; }
+    .produto p { color: #666; font-size: 0.9rem; min-height: 40px; }
+    
+    .preco-box { display: flex; align-items: center; gap: 10px; margin: 10px 0; }
+    .preco-antigo { text-decoration: line-through; color: #999; font-size: 0.9rem; }
+    .preco { color: #7f00ff; font-size: 1.5rem; font-weight: bold; }
+    
+    .btn {
+      background: #25D366;
+      color: white;
+      padding: 14px;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+      font-weight: bold;
+      font-size: 1rem;
+      text-decoration: none;
+      display: block;
+      text-align: center;
+      width: 100%;
+    }
+    .btn:hover { background: #1ebe5b; }
+    
+    footer {
+      background: #222;
+      color: white;
+      text-align: center;
+      padding: 30px 20px;
+      margin-top: 50px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>🛍️ Catálogo Store EW</h1>
+    <p>Os melhores produtos com entrega rápida pra Capela e região</p>
+  </header>
+
+  <div class="busca">
+    <input type="text" placeholder="🔍 Buscar produto...">
+  </div>
+
+  <div class="container">
+    
+    <!-- camisetas testes -->
+    <div class="camisa">
+      <img src="https://i.postimg.cc/3rSX79wn/26c091373e9a424742666a6e9dcf5a30-(1).jpg" alt="camisetas teste">
+      <h3>Camisetas teste</h3>
+      <p>camisa de alta qualidade</p>
+      <div class="preco-box">
+        <span class="preco-antigo">R$ 79,90</span>
+        <span class="preco">R$ 49,90</span>
+      </div>
+      <a href="https://wa.me/557996375893?text=Olá! Quero a camiseta teste por R$49,90" class="btn">Comprar no WhatsApp</a>
+    </div>
+
+    <!-- PRODUTO 2 -->
+    <div class="produto">
+      <img src="https://via.placeholder.com/400x400/e100ff/ffffff?text=Produto+2" alt="Produto 2">
+      <h3>Controle Bluetooth ipega</h3>
+      <p>Pra jogar ARK, BT3, eFootball no celular. 20h de bateria</p>
+      <div class="preco-box">
+        <span class="preco-antigo">R$ 159,90</span>
+        <span class="preco">R$ 129,90</span>
+      </div>
+      <a href="https://wa.me/55SEUNUMEROAQUI?text=Olá! Quero o Controle Bluetooth ipega por R$129,90" class="btn">Comprar no WhatsApp</a>
+    </div>
+
+    <!-- PRODUTO 3 -->
+    <div class="produto">
+      <img src="https://via.placeholder.com/400x400/222/ffffff?text=Produto+3" alt="Produto 3">
+      <h3>Fone Gamer RGB</h3>
+      <p>Som 7.1 + Microfone com cancelamento de ruído. P2 e USB</p>
+      <div class="preco-box">
+        <span class="preco">R$ 89,90</span>
+      </div>
+      <a href="https://wa.me/55SEUNUMEROAQUI?text=Olá! Quero o Fone Gamer RGB por R$89,90" class="btn">Comprar no WhatsApp</a>
+    </div>
+
+    <!-- PRODUTO 4 - COPIA E COLA PRA ADICIONAR MAIS -->
+    <div class="produto">
+      <img src="https://via.placeholder.com/400x400/FF6B00/ffffff?text=Produto+4" alt="Produto 4">
+      <h3>Suporte Gamer pra Celular</h3>
+      <p>Com cooler e LED. Não deixa o Poco esquentar jogando</p>
+      <div class="preco-box">
+        <span class="preco">R$ 59,90</span>
+      </div>
+      <a href="https://wa.me/557996375893?text=Olá! Quero o Suporte Gamer pra Celular por R$59,90" class="btn">Comprar no WhatsApp</a>
+    </div>
+
+  </div>
+
+  <footer>
+    <p><b>Catálogo Store EW</b></p>
+    <p>WhatsApp: (79) 996653261 | Capela - SE</p>
+    <p>© 2026 - Entregamos em todo Brasil</p>
+  </footer>
+
+</body>
+</html>
